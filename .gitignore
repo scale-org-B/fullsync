@@ -1,0 +1,19 @@
+# root directory
+/.gradle/
+/build/
+/.idea/
+/out/
+/offline-repository
+# everywhere
+.settings/
+.project
+.classpath
+.directory
+*~
+*.kdev4
+.*.swp
+
+# /resources/images/
+/resources/images/*.ico
+/resources/images/*.png
+/resources/images/*.gif
